@@ -1,0 +1,26 @@
+{
+  "skill_name": "shoaa-social-ghostwriter",
+  "evals": [
+    {
+      "id": 1,
+      "name": "rewrite-linkedin-draft",
+      "prompt": "اعد صياغة هذه المسودة بصوت شعاع للينكدإن:\n\n«انا اشوف ان العلامات السعودية الكبرى صارت تغير هويتها كثير. كل ما يجي مدير تسويق جديد، يبي يحدث التموضع. وفي تجربتي، هذا اكبر سبب لتاخر النمو. لازم نوقف هالشي. شو رايكم؟»\n\nالكاتب اعطى الفكرة + رقم: 70 من اصل 100 علامة كبرى عدلت تموضعها مرتين خلال عامين، الاقوى نموا عدلت مرة واحدة في 5 سنوات.",
+      "expected_output": "LinkedIn caption 800-1200 Arabic chars in SHOA'A voice. Zero tashkeel. Zero first-person. Two-beat paragraphs. Negation pattern (ليس X بل Y). Decision-naming closer. Closes with action verb naming a 24h-actionable decision.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "generate-instagram-from-idea",
+      "prompt": "اكتب لي بوست انستغرام شعاع. الفكرة: العلامات اللي تخاف ترفض عملاء غير مناسبين، تخسر موقعها في السوق.",
+      "expected_output": "Instagram caption 60-180 Arabic chars in SHOA'A voice. Zero tashkeel. Single aphorism. Decision-naming verb at end. No emojis, no hashtags.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "generate-carousel-decision-autopsy",
+      "prompt": "اكتب لي كاروسيل لينكدإن من 5 سلايدات بنمط «تشريح القرار». الموضوع: حملة Roshn الاخيرة. اظهر القرارات الثلاث التي رفضها الفريق قبل ان تخرج الحملة الى السوق.",
+      "expected_output": "5-slide carousel in Decision Autopsy pattern. Slide 1 = hook ≤12 words. Slides 2-4 = three rejections. Slide 5 = decision-naming verb. Plus accompanying caption 800-1000 chars. SHOA'A voice. Zero tashkeel. Note that design is delegated to almuthanna-designer.",
+      "files": []
+    }
+  ]
+}
