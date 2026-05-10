@@ -105,5 +105,5 @@ MIT — use it, fork it, adapt it.
 
 SHOA'A Studio — Strategy Studio for practitioners.
 
-Author: محنك أبوديه  
+Author: محنك  
 Email: shoaa.co.ai@gmail.com
